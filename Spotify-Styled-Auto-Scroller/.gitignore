@@ -1,0 +1,16 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Local media assets (do not redistribute without permission)
+arctic_monkeys_-_i_wanna_be_yours_(mp3.pm).mp3
+cover.jfif
